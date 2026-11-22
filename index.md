@@ -5,7 +5,7 @@ title: Vaultie Trades privacy policy
 
 # Vaultie Trades: Privacy Policy
 
-**Effective date:** 21 November 2026
+**Effective date:** 23 November 2026
 
 Vaultie Trades ("the game", "we") is a trading card game for players aged **13 and over**, on Android phones and iPhones. You can play it on one device, with friends on the same Wi-Fi network, or with friends online. This policy explains what information the game uses and where it goes.
 
@@ -27,6 +27,7 @@ Vaultie Trades ("the game", "we") is a trading card game for players aged **13 a
 | Settings (sound, music, vibration, reduced motion and which onboarding boxes you dismissed) | To remember your preferences | Change them in the app, clear the app's data or uninstall |
 | Saved games (on the device that hosts a game) | To resume a game after an interruption | Delete the saved game in the app, clear the app's data, or uninstall |
 | Your trophies, achievement progress and B2 Gems | To keep what you've earned across games | Clear the app's data or uninstall |
+| Your level and its XP, your shield (its points and the best you've reached) and your last 10 games' shield results, which intros you've seen, and your bots' Auto level | To open the game's features one at a time and show your shield | Clear the app's data or uninstall |
 | History: the results of your last 20 finished games (the final standings, awards and everyone's holdings), with the nicknames and avatars of the players at those tables | So you can look back at how your games went | Clear the app's data or uninstall; the oldest game goes as each new one is kept |
 | The kits you own and your three kit loadouts, kept in your wallet beside your B2 Gems | To keep what you've bought with Gems and set up for your next games | Clear the app's data or uninstall |
 | A report of the last crash: the game as it stood, the error, and the app's recent technical log | So you can send it to us if you choose; Home offers it once | Dismiss it when offered (it's deleted then), clear the app's data, or uninstall |
@@ -42,14 +43,14 @@ This information isn't sent to us or to any third party, except the game logs an
 ## Saves in Google Play Games
 If you sign in to Google Play Games in the Android app, the app keeps **one save** of your progress in your Google account, through Play Games' saved games. Google stores it for you; it isn't in our Firebase project, and we don't receive a copy.
 
-- **What's in it:** what a backup holds (your nickname, avatar, trophies, the kits you own and your loadouts, your History with other people's names left out, and your settings), with a random ID for the phone that saved it and the time. **Your B2 Gems aren't in it:** your Gems' history keeps your balance, and a restore takes your Gems from there.
+- **What's in it:** what a backup holds (your nickname, avatar, trophies, your level and shield, the kits you own and your loadouts, your History with other people's names left out, and your settings), with a random ID for the phone that saved it and the time. **Your B2 Gems aren't in it:** your Gems' history keeps your balance, and a restore takes your Gems from there.
 - **When it's saved:** after each finished game and when you leave the app, if something changed. A phone saves only once it made the save or restored it. If your account holds a save another phone made, the app asks first: **Restore** or **Not now** on a new phone, or which of the two to keep on a phone with its own progress. Nothing is replaced without your choice.
 - **Deleting it:** in Google Play Games' settings, which can delete a game's data (Vaultie Trades). Uninstalling the game doesn't delete it.
 
 ## Saves on iPhone
 If you sign in to Game Center in the iPhone app, the app keeps **one save** of your progress in our **Google Firebase** project (Cloud Firestore), under your Firebase sign-in ID, which Firebase links to your Game Center account. Only your own sign-in can read or write it: nobody else's app can find it, list it or change it.
 
-- **What's in it:** the same as a Play Games save (your nickname, avatar, trophies, the kits you own and your loadouts, your History with other people's names left out, and your settings), with a random ID for the phone that saved it and the time it arrived. **Your B2 Gems aren't in it:** your Gems' history keeps your balance, and a restore takes your Gems from there.
+- **What's in it:** the same as a Play Games save (your nickname, avatar, trophies, your level and shield, the kits you own and your loadouts, your History with other people's names left out, and your settings), with a random ID for the phone that saved it and the time it arrived. **Your B2 Gems aren't in it:** your Gems' history keeps your balance, and a restore takes your Gems from there.
 - **When it's saved:** after each finished game and when you leave the app, if something changed, and with the same choice first when the account holds another phone's save: **Restore** or **Not now**, or which of the two to keep. Nothing is replaced without your choice.
 - **How long:** as long as the game is offered, as your Gems' history is. Uninstalling the game doesn't delete it; ask us at the address below to delete it.
 
@@ -57,7 +58,8 @@ If you sign in to Game Center in the iPhone app, the app keeps **one save** of y
 - When you **host** a game, your phone runs a small game server on your local network. Other players join from the app or by scanning a QR code in their web browser.
 - The devices exchange only what the game needs:
   - nicknames and avatar choices, and the frame, name stamp and its landing, podium celebration and step, Business Card, pod plate and card sleeve you equipped in the Store, with the colours you picked for them;
-  - your Business Card's game highlights, such as games played, wins and trophies, which the others at your table can see, with your best net worth, the highest you have finished a game with. Other players' phones show these during the game and don't keep them;
+  - your Business Card's game highlights, such as games played, wins and trophies, which the others at your table can see, with your best net worth, the highest you have finished a game with, and your level and shield. Other players' phones show these during the game and don't keep them;
+  - after a game, the host's phone sends each player's phone only that player's own game facts for their level and shield (such as how many of their builds were the best they could make), never anyone else's;
   - a random player ID your phone makes for itself, not linked to you or any account, which other phones at your table keep only to count how many different friends their player has played with;
   - the moves you make;
   - the information the game rules make public, such as stakes and Boosters.
@@ -69,7 +71,7 @@ If you sign in to Game Center in the iPhone app, the app keeps **one save** of y
 
 ## Playing with friends online
 - When you **invite friends online**, your phone still runs the game. It connects to **Vaultie Trades' relay**, a small service on Cloudflare's network, which passes messages between your phone and each friend's phone over an **encrypted connection**.
-- The relay passes the same game information as a Wi-Fi table: nicknames and avatars, Business Card highlights, the random player ID, the moves you make, and what the rules make public. Private details, such as another player's cash and net worth, are never sent to anyone else.
+- The relay passes the same game information as a Wi-Fi table: nicknames and avatars, Business Card highlights (your level and shield among them), the random player ID, the moves you make, and what the rules make public. Private details, such as another player's cash and net worth, are never sent to anyone else.
 - **The relay keeps no messages.** While a table exists it keeps only the table's code and a key that lets the host's phone back in, and it forgets a table 24 hours after its host leaves.
 - Like any internet service, Cloudflare handles your device's network address to deliver the messages. The relay doesn't record it, and **players never see each other's addresses**. Cloudflare's own privacy policy covers its network.
 - Anyone with your table's **invite link** joins at once, and anyone who types its **6-character code** waits for you to let them in. Share them only with friends.
